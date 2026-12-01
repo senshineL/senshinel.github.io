@@ -28,6 +28,10 @@ sections:
     type: "news"
     entries:
       - year: 2026
+        date: "Nov 30, 2026"
+        category: "AAAI"
+        content: "Three papers on online approximation algorithms (<a href='https://arxiv.org/abs/2607.27807'>line aggregation</a> and <a href='https://arxiv.org/abs/2606.22831'>vertex cover</a>) and <a href='https://arxiv.org/abs/2605.08756'>agentic heuristic design</a> have been accepted to AAAI 2027."
+      - year: 2026
         date: "Nov 26, 2026"
         category: "Funding"
         content: "My project on agentic job-shop scheduling was approved under the NSFC Major Research Plan (PI, 2027-2029)."
@@ -221,18 +225,6 @@ sections:
             title: "Online Multi-Level Aggregation with Per-Batch Maximum Delay"
             tags: ["L2O"]
             venue: "arXiv preprint arXiv:2608.06796. <a href='https://arxiv.org/abs/2608.06796'>[Arxiv]</a>"
-          - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>, Ke Tang"
-            title: "Learning-Augmented and Randomized Algorithms for Line Aggregation with Delays"
-            tags: ["L2O"]
-            venue: "arXiv preprint arXiv:2607.27807. <a href='https://arxiv.org/abs/2607.27807'>[Arxiv]</a>"
-          - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>"
-            title: "Learning-Augmented Algorithms for Online Vertex Cover"
-            tags: ["L2O"]
-            venue: "arXiv preprint arXiv:2606.22831. <a href='https://arxiv.org/abs/2606.22831'>[Arxiv]</a>"
-          - authors: "Haoze Lv, Ning Lu, Ziang Zhou, Yew-Soon Ong, <b>Shengcai Liu*</b>"
-            title: "AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design"
-            tags: ["L2O", "LLM/Agent"]
-            venue: "arXiv preprint arXiv:2605.08756. <a href='https://arxiv.org/abs/2605.08756'>[Arxiv]</a>"
           # - authors: "Zhiyuan Wang, <b>Shengcai Liu</b>, Shaofeng Zhang, Ke Tang"
           #   title: "A Novel Population Initialization Method via Adaptive Experience Transfer for General-Purpose Binary Evolutionary Optimization"
           #   venue: "arXiv preprint arXiv:2512.00341. <a href='https://arxiv.org/abs/2512.00341.pdf'>[Arxiv]</a>"
@@ -259,6 +251,7 @@ sections:
             venue: "<b>IEEE Transactions on Emerging Topics in Computational Intelligence</b>, 2026, Early Access. <a href='https://ieeexplore.ieee.org/document/11807982/'>[Paper]</a> <a href='https://arxiv.org/abs/2507.21740'>[Arxiv]</a>"
           - authors: "<b>Shengcai Liu</b> and Ke Tang"
             title: "From general problem solver to scalable agentic problem solver"
+            tags: ["L2O", "LLM/Agent"]
             venue: "<b>AI Plus</b> (Commentary), 1: 100009, September 30, 2026. <a href='https://www.the-innovation.org/ai-plus/article/doi/10.59717/ipj.aiplus.2026.100009'>[Paper]</a>"
           - authors: "Wenjie Chen, Li Zhuang, Ziying Luo, Yu Liu, Jiahao Wu, <b>Shengcai Liu*</b>"
             title: "Personalized Treatment Outcome Prediction from Scarce Data via Dual-Channel Knowledge Distillation and Adaptive Fusion"
@@ -342,6 +335,18 @@ sections:
             venue: "<b>IEEE Transactions on Evolutionary Computation</b>, 2021, 25(3): 595-607. <a href='https://ieeexplore.ieee.org/document/9354852/'>[Paper]</a> <a href='https://arxiv.org/pdf/2007.00501.pdf'>[Arxiv]</a> <a href='https://github.com/senshineL/CEPS'>[Code]</a>"
       - title: "Conference Papers"
         entries: # 原 items 改为 entries
+          - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>, Ke Tang"
+            title: "Learning-Augmented and Randomized Algorithms for Line Aggregation with Delays"
+            tags: ["L2O"]
+            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2607.27807'>[Arxiv]</a>"
+          - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>"
+            title: "Learning-Augmented Algorithms for Online Vertex Cover"
+            tags: ["L2O"]
+            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2606.22831'>[Arxiv]</a>"
+          - authors: "Haoze Lv, Ning Lu, Ziang Zhou, Yew-Soon Ong, <b>Shengcai Liu*</b>"
+            title: "AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design"
+            tags: ["L2O", "LLM/Agent"]
+            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2605.08756'>[Arxiv]</a>"
           - authors: "Jiahao Wu, Ning Lu, <b>Shengcai Liu*</b>, Kun Wang, Yanting Yang, Baijiong Lin, Chen Jason Zhang, Li Qing, Ke Tang"
             title: "Train at the Moving Edge: Rollout-Efficient RL for Large Reasoning Models"
             tags: ["LLM/Agent"]
