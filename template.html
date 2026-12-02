@@ -883,7 +883,7 @@
         {% for paper in group.entries %}
         <li class="publication-item" data-publication-item>
             <span class="publication-authors">{{ paper.authors }}.</span>
-            <span class="publication-title">{{ paper.title }}.</span>
+            <span class="publication-title">{{ paper.title }}{% if not paper.title.endswith(('.', '?', '!')) %}.{% endif %}</span>
             <span class="publication-venue">{{ paper.venue }}{% if paper.tags %}{% for tag in paper.tags %} <span class="publication-tag" data-tag="{{ tag }}">{{ tag }}</span>{% endfor %}{% elif paper.tag %} <span class="publication-tag" data-tag="{{ paper.tag }}">{{ paper.tag }}</span>{% endif %}</span>
         </li>
         {% endfor %}

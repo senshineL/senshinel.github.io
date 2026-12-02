@@ -213,6 +213,18 @@ sections:
       - title: "Preprints"
         note: "(First/corresponding-authored works listed; * indicates corresponding author; See <a href='https://scholar.google.com/citations?user=tV0nV3oAAAAJ&hl=en'>Google Scholar</a> for the complete list.)"
         entries:
+          - authors: "Haoze Lv, Shaofeng Zhang, <b>Shengcai Liu*</b>, Ke Tang*"
+            title: "How Good Are Coding Agents at Automatic Algorithm Design?"
+            tags: ["L2O", "LLM/Agent"]
+            venue: "arXiv preprint arXiv:2611.36339. <a href='https://arxiv.org/abs/2611.36339'>[Arxiv]</a> <a href='https://github.com/Antoniano1963/Agentic-AAD'>[Code]</a>"
+          - authors: "Zubin Zheng, Jiahao Wu, Shaofeng Zhang, Zhirui Zhang, Yew-Soon Ong, <b>Shengcai Liu*</b>"
+            title: "Act First, Reason Later: Accelerating On-Policy Distillation for Multi-Turn Agents via Reference-Conditioned Inverse Dynamics"
+            tags: ["LLM/Agent"]
+            venue: "arXiv preprint arXiv:2609.36608. <a href='https://arxiv.org/abs/2609.36608'>[Arxiv]</a>"
+          - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>, Ke Tang"
+            title: "Online Service with Per-Batch Maximum Delays"
+            tags: ["L2O"]
+            venue: "arXiv preprint arXiv:2608.18577. <a href='https://arxiv.org/abs/2608.18577'>[Arxiv]</a>"
           - authors: "Shaofeng Zhang, <b>Shengcai Liu*</b>, Zhiyuan Wang, Ke Tang*"
             title: "Evolving Parallel Algorithm Portfolios via Potential-Aware Instance Generation with LLMs"
             tags: ["L2O", "LLM/Agent"]
@@ -221,8 +233,8 @@ sections:
             title: "MuEvo: LLM-Driven Evolution of Multi-Heuristic Ensemble"
             tags: ["L2O", "LLM/Agent"]
             venue: "arXiv preprint arXiv:2608.03636. <a href='https://arxiv.org/abs/2608.03636'>[Arxiv]</a>"
-          - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>"
-            title: "Online Multi-Level Aggregation with Per-Batch Maximum Delay"
+          - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>, Ke Tang"
+            title: "Online Multi-Level Aggregation with Maximum Delay"
             tags: ["L2O"]
             venue: "arXiv preprint arXiv:2608.06796. <a href='https://arxiv.org/abs/2608.06796'>[Arxiv]</a>"
           # - authors: "Zhiyuan Wang, <b>Shengcai Liu</b>, Shaofeng Zhang, Ke Tang"
