@@ -70,9 +70,22 @@
             border-top: 1px solid var(--rule-color);
         }
 
-        li {
+        ol > li {
             padding: 18px 0;
             border-bottom: 1px solid var(--rule-color);
+        }
+
+        ol > li > p {
+            margin: 6px 0 0;
+        }
+
+        ol > li > ul {
+            margin: 4px 0 0;
+            padding-left: 20px;
+        }
+
+        ol > li > ul > li + li {
+            margin-top: 4px;
         }
 
         li strong {
@@ -93,29 +106,32 @@
 
 <body>
     <main>
-        <a class="back-link" href="index.html#tag_ri">Back to homepage</a>
-        <h1>Before You Apply: Things You Must Know<br>在你申请之前你必须知道的事</h1>
+        <a class="back-link" href="index.html#recruitment">Back to homepage</a>
+        <h1>Before You Apply: Things You Must Know<br>申请须知</h1>
         <p class="lead">Graduate study in my group is for people who want to grow through serious research, not simply collect a credential.</p>
 
         <ol>
             <li>
-                <strong>If your main goal is to get a degree so that you can find a better job, please do not apply.</strong>
+                <strong>You should have strong coding ability, strong mathematical ability, or both.</strong>
+                <p>The following are examples of evidence.</p>
+                <ul>
+                    <li>A first-author paper at a CCF-A venue.</li>
+                    <li>A first-author paper in an IEEE Transactions journal ranked Q1 in JCR.</li>
+                    <li>Meaningful GitHub projects that show your own contributions.</li>
+                    <li>A medal in the ICPC (ACM-ICPC) or a comparable collegiate algorithmic programming contest.</li>
+                </ul>
+                <p>Before emailing, make sure your materials clearly demonstrate your ability.</p>
             </li>
             <li>
-                <strong>If you want to become outstanding rather than average, you may consider applying.</strong>
-                But you should be ready for the expectations below.
+                <strong>You are welcome to apply if you want to do outstanding research and are ready to meet these expectations.</strong>
+                If your main goal is to earn a degree to find a better job, please do not apply.
             </li>
             <li>
                 <strong>You must be self-motivated.</strong>
-                This means you have a clear sense of what you want, at least for the next three to five years, and you are willing to invest serious time and effort without being pushed. You are responsible for your own graduation. As your supervisor, I can help you reach your goal, but I cannot replace your ownership. If you do not take responsibility for the process, you should not blame your supervisor or the environment for the outcome.
-            </li>
-            <li>
-                <strong>I will not push you or chase you for progress.</strong>
-                I will not schedule regular meetings just to ask what you have done. You should contact me and book time when you need discussion, feedback, or help. I also will not require you to work a fixed number of hours every day. Instead, you must keep yourself in good condition: exercise regularly, maintain a stable mindset, and make steady daily progress.
-            </li>
-            <li>
-                <strong>You should have strong coding ability, strong mathematical ability, or both.</strong>
-                Evidence can take many forms: technically solid papers at CCF-A venues, a strong GitHub profile with meaningful projects, medals in serious competitions, or other work that clearly demonstrates your ability. Before sending an email, think carefully about whether your materials can prove this.
+                <ul>
+                    <li>This means you have a clear sense of what you want, at least for the next three to five years, and you are willing to invest serious time and effort without being pushed. You are responsible for your own graduation. As your supervisor, I can help you reach your goal, but I cannot replace your ownership. If you do not take responsibility for the process, you should not blame your supervisor or the environment for the outcome.</li>
+                    <li>I will not schedule regular meetings just to ask what you have done. You should contact me and book time when you need discussion, feedback, or help. I also will not require you to work a fixed number of hours every day. Instead, you must keep yourself in good condition: exercise regularly, maintain a stable mindset, and make steady daily progress.</li>
+                </ul>
             </li>
         </ol>
 

@@ -50,6 +50,7 @@
         body>blockquote,
         body>ul,
         body>ol,
+        .recruitment-callout,
         .news-panel,
         .publication-filter-bar,
         .publication-group,
@@ -376,8 +377,6 @@
         }
 
         .application-note-link {
-            display: inline-block;
-            margin-top: 2px;
             font-weight: 620;
         }
 
@@ -455,7 +454,7 @@
         }
 
         body>blockquote li,
-        body>ul:not(.bio-block):not(.recruitment-callout) li,
+        body>ul:not(.bio-block) li,
         body>ol li {
             margin-bottom: 10px;
         }
@@ -463,12 +462,10 @@
         .recruitment-callout {
             margin-top: 10px;
             margin-bottom: 26px;
-            padding: 14px 18px !important;
-            list-style: none;
+            padding: 14px 18px;
             border-left: 3px solid var(--callout-border);
             border-radius: 0 6px 6px 0;
             background: var(--callout-bg);
-            color: var(--text-color) !important;
         }
 
         .recruitment-callout p {
@@ -477,7 +474,23 @@
             color: var(--muted-color);
         }
 
-        body>ul:not(.bio-block):not(.recruitment-callout) {
+        .recruitment-internships {
+            margin-bottom: 14px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--rule-color);
+        }
+
+        .recruitment-internships strong {
+            display: block;
+            color: var(--heading-color);
+        }
+
+        .recruitment-callout a {
+            text-decoration: underline;
+            text-underline-offset: 0.15em;
+        }
+
+        body>ul:not(.bio-block) {
             margin-top: 0;
             margin-bottom: 22px;
             padding-left: 22px;
@@ -616,6 +629,25 @@
 
         .people-list li {
             margin-bottom: 6px;
+        }
+
+        .people-detail {
+            margin-top: 1px;
+            font-size: 14px;
+        }
+
+        .people-detail strong {
+            color: var(--heading-color);
+            font-weight: 620;
+        }
+
+        .people-internship-period {
+            white-space: nowrap;
+        }
+
+        .alumni-destination {
+            display: flex;
+            gap: 6px;
         }
 
         .page-footer {
@@ -772,6 +804,20 @@
         <p>{{ biography.cn }}</p>
     </ul>
 
+    {% if recruitment and recruitment.enabled %}
+    <div id="recruitment" class="recruitment-callout" lang="zh-CN">
+        {% if recruitment.internships %}
+        <div class="recruitment-internships">
+            <p>
+                <strong>合作与研究实习</strong>
+                {{ recruitment.internships }}
+            </p>
+        </div>
+        {% endif %}
+        <p>{{ recruitment.content }}</p>
+    </div>
+    {% endif %}
+
     <div id="nav_bar">
         <ul>
             {% for section in sections %}
@@ -838,11 +884,6 @@
             {% endfor %}
         </ul>
     </blockquote>
-    {% if section.recruitment and section.recruitment.enabled %}
-    <ul class="recruitment-callout" style="padding-inline-start:20px;padding-left:20px; color: #FF0000">
-        <p>{{ section.recruitment.content }}</p>
-    </ul>
-    {% endif %}
 
     {% elif section.type == 'list_detailed' %}
     <blockquote>
@@ -912,7 +953,18 @@
             <p class="activity-category">{{ group.title }}</p>
             <ul class="activity-content people-list">
                 {% for item in group.entries %}
-                <li>{{ item }}</li>
+                <li>{{ item.text if item is mapping else item }}{% if item.internship %}
+                    <div class="people-detail" lang="en">
+                        {{ 'Incoming Research Intern' if item.internship.incoming else 'Research Intern' }} at
+                        <strong>{{ item.internship.organization }}</strong>
+                        <span class="people-internship-period">({{ item.internship.period }})</span>
+                    </div>
+                {% elif item.destination %}
+                    <div class="people-detail alumni-destination">
+                        <span aria-hidden="true">&rarr;</span>
+                        <span><strong lang="zh-CN">{{ item.destination.cn }}</strong> / <span lang="en">{{ item.destination.en }}</span></span>
+                    </div>
+                {% endif %}</li>
                 {% endfor %}
             </ul>
         </li>
@@ -938,11 +990,11 @@
         <p style="margin-top: 5px;">
             <!-- 1. 访客统计部分 -->
             {% if footer.show_visitor_count %}
-            <!-- 引入不蒜子脚本 -->
-            <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-            <span id="busuanzi_container_site_pv" style="display:none">
-                {{ footer.text_cn }}: <span id="busuanzi_value_site_pv" style="font-weight: bold; color: #000;"></span>
+            <span id="busuanzi_container_site_pv" data-counter-state="unavailable"
+                data-unavailable-text="暂不可用" data-cached-text="（上次统计）">
+                {{ footer.text_cn }}: <span id="busuanzi_value_site_pv" aria-live="polite" style="font-weight: bold; color: #000;">暂不可用</span><span id="visitor-counter-status"></span>
             </span>
+            <script defer src="./files/visitor-counter.js"></script>
             <!-- 分隔符 -->
             &nbsp;&nbsp;|&nbsp;&nbsp;
             {% endif %}

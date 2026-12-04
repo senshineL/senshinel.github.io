@@ -50,6 +50,7 @@
         body>blockquote,
         body>ul,
         body>ol,
+        .recruitment-callout,
         .news-panel,
         .publication-filter-bar,
         .publication-group,
@@ -376,8 +377,6 @@
         }
 
         .application-note-link {
-            display: inline-block;
-            margin-top: 2px;
             font-weight: 620;
         }
 
@@ -455,7 +454,7 @@
         }
 
         body>blockquote li,
-        body>ul:not(.bio-block):not(.recruitment-callout) li,
+        body>ul:not(.bio-block) li,
         body>ol li {
             margin-bottom: 10px;
         }
@@ -463,12 +462,10 @@
         .recruitment-callout {
             margin-top: 10px;
             margin-bottom: 26px;
-            padding: 14px 18px !important;
-            list-style: none;
+            padding: 14px 18px;
             border-left: 3px solid var(--callout-border);
             border-radius: 0 6px 6px 0;
             background: var(--callout-bg);
-            color: var(--text-color) !important;
         }
 
         .recruitment-callout p {
@@ -477,7 +474,23 @@
             color: var(--muted-color);
         }
 
-        body>ul:not(.bio-block):not(.recruitment-callout) {
+        .recruitment-internships {
+            margin-bottom: 14px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--rule-color);
+        }
+
+        .recruitment-internships strong {
+            display: block;
+            color: var(--heading-color);
+        }
+
+        .recruitment-callout a {
+            text-decoration: underline;
+            text-underline-offset: 0.15em;
+        }
+
+        body>ul:not(.bio-block) {
             margin-top: 0;
             margin-bottom: 22px;
             padding-left: 22px;
@@ -618,6 +631,25 @@
             margin-bottom: 6px;
         }
 
+        .people-detail {
+            margin-top: 1px;
+            font-size: 14px;
+        }
+
+        .people-detail strong {
+            color: var(--heading-color);
+            font-weight: 620;
+        }
+
+        .people-internship-period {
+            white-space: nowrap;
+        }
+
+        .alumni-destination {
+            display: flex;
+            gap: 6px;
+        }
+
         .page-footer {
             margin-top: 34px;
             padding-top: 18px;
@@ -740,7 +772,7 @@
                 </td>
                 <td width="500" height="274">
                     <h1>Shengcai LIU (刘晟材)</h1>
-                    <p>副研究员（助理教授），博导<br>
+                    <p>助理教授，博导<br>
                         Tenure-Track Assistant Professor, Ph.D Supervisor<br>
                         
                         Department of Computer Science and Engineering<br>
@@ -773,6 +805,20 @@
     <ul class="bio-block" style="padding-inline-start:20px;padding-left:20px;padding-right:20px">
         <p>刘晟材博士，分别在2014年和2020年于中国科学技术大学计算机学院获得学士和博士学位。曾在新加坡科技研究局担任高级研究科学家，现任南方科技大学计算机科学与工程系助理教授、博导，北京中关村学院兼职博导，并担任 IEEE TETCI 副编。长期从事学习优化 (Learn to optimize)、大模型（LLM）/ 智能体（Agents）及其在计算代码优化、科学领域的应用研究。已获批主持国自然基金两项、华为合作项目两项，迄今已在NeurIPS、ICML、AAAI等CCF-A类会议以及IEEE TPAMI、TEVC等人工智能旗舰期刊上以一作/通讯作者身份发表论文30余篇。刘博士曾多次受邀在国际学术会议上做大会报告，包括达格施图尔城堡研讨会2023、IEEE世界计算智能大会2022、以及第七届演化计算与学习研讨会。</p>
     </ul>
+
+    
+    <div id="recruitment" class="recruitment-callout" lang="zh-CN">
+        
+        <div class="recruitment-internships">
+            <p>
+                <strong>合作与研究实习</strong>
+                课题组与华为、AMD、深度机智等企业长期开展科研合作。我会推荐研究表现出色的研究生到 <span lang='en'>LLM/Agent, Embodied AI, and AI Infra</span> 领域的前沿实验室做研究实习。详情见 <a href='#tag_students' lang='en'>People &amp; Alumni</a>。
+            </p>
+        </div>
+        
+        <p><strong>招募</strong>：本课题组常年招收硕士生、博士生、访问学生、博士后和研究助理教授，不定时招收北京中关村学院与南方科技大学联合培养的博士生。 欢迎数理基础扎实、代码能力强的同学（<a class='application-note-link' href='before-you-apply.html'>申请须知</a>）申请。 申请时请将本人自述、成绩单、个人简历及能力证明材料发送至邮箱 liusc3 AT sustech.edu.cn 以及 chengy6 AT mail.sustech.edu.cn。邮件主题请注明「姓名＋申请职位」或「姓名＋拟入学年份＋硕士生或博士生」。 【由于申请邮件数量较多，恕无法逐一回复。】</p>
+    </div>
+    
 
     <div id="nav_bar">
         <ul>
@@ -825,7 +871,7 @@
                     <time class="news-date">Nov 30, 2026</time>
                     <span class="news-content"><span class="news-category">[AAAI]</span>Three papers on online approximation algorithms (<a href='https://arxiv.org/abs/2607.27807'>line aggregation</a> and <a href='https://arxiv.org/abs/2606.22831'>vertex cover</a>) and <a href='https://arxiv.org/abs/2605.08756'>agentic heuristic design</a> have been accepted to AAAI 2027.</span>
                 </li>
-
+                
                 <li class="news-item">
                     <time class="news-date">Nov 26, 2026</time>
                     <span class="news-content"><span class="news-category">[Funding]</span>My project on agentic job-shop scheduling was approved under the NSFC Major Research Plan (PI, 2027-2029).</span>
@@ -988,12 +1034,6 @@
             
         </ul>
     </blockquote>
-    
-    <ul class="recruitment-callout" style="padding-inline-start:20px;padding-left:20px; color: #FF0000">
-        <p><strong>招募</strong>: 本课题组常年招收硕士/博士研究生、访问学生、博士后、研究助理教授，不定时招收北京中关村学院-南方科技大学联合培养博士生。 欢迎数理基础扎实、代码能力强的同学申请。申请时请将本人自述、成绩单、个人简历及相关能力发送至邮箱 liusc3 AT sustech.edu.cn 以及 chengy6 AT mail.sustech.edu.cn，邮件主题请注明为 申请人姓名+申请xx职位/xxx年入学博士生/硕士生. 【由于申请邮件数量较多，恕无法逐一回复。】 <br><br> <strong>Recruitment</strong>: We have open positions for M.Sc./Ph.D. students, Visiting Scholars, Postdocs, and Research Assistant Professors. Candidates with strong backgrounds in mathematics and programming are highly encouraged to apply. To Apply: Please email your CV, transcripts, and personal statement to liusc3 AT sustech.edu.cn and chengy6 AT mail.sustech.edu.cn. Subject Line: Name + Position Applied / Intake Year. [Due to the large volume of applications, I am unable to reply to every email.] <br><br> <a class='application-note-link' href='before-you-apply.html'>Before You Apply: Things You Must Know（在你申请之前你必须知道的事）</a>
-</p>
-    </ul>
-    
 
     
 
@@ -1089,19 +1129,19 @@
             <span class="publication-title">How Good Are Coding Agents at Automatic Algorithm Design?</span>
             <span class="publication-venue">arXiv preprint arXiv:2611.36339. <a href='https://arxiv.org/abs/2611.36339'>[Arxiv]</a> <a href='https://github.com/Antoniano1963/Agentic-AAD'>[Code]</a> <span class="publication-tag" data-tag="L2O">L2O</span> <span class="publication-tag" data-tag="LLM/Agent">LLM/Agent</span></span>
         </li>
-
+        
         <li class="publication-item" data-publication-item>
             <span class="publication-authors">Zubin Zheng, Jiahao Wu, Shaofeng Zhang, Zhirui Zhang, Yew-Soon Ong, <b>Shengcai Liu*</b>.</span>
             <span class="publication-title">Act First, Reason Later: Accelerating On-Policy Distillation for Multi-Turn Agents via Reference-Conditioned Inverse Dynamics.</span>
             <span class="publication-venue">arXiv preprint arXiv:2609.36608. <a href='https://arxiv.org/abs/2609.36608'>[Arxiv]</a> <span class="publication-tag" data-tag="LLM/Agent">LLM/Agent</span></span>
         </li>
-
+        
         <li class="publication-item" data-publication-item>
             <span class="publication-authors">Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>, Ke Tang.</span>
             <span class="publication-title">Online Service with Per-Batch Maximum Delays.</span>
             <span class="publication-venue">arXiv preprint arXiv:2608.18577. <a href='https://arxiv.org/abs/2608.18577'>[Arxiv]</a> <span class="publication-tag" data-tag="L2O">L2O</span></span>
         </li>
-
+        
         <li class="publication-item" data-publication-item>
             <span class="publication-authors">Shaofeng Zhang, <b>Shengcai Liu*</b>, Zhiyuan Wang, Ke Tang*.</span>
             <span class="publication-title">Evolving Parallel Algorithm Portfolios via Potential-Aware Instance Generation with LLMs.</span>
@@ -1287,19 +1327,19 @@
             <span class="publication-title">Learning-Augmented and Randomized Algorithms for Line Aggregation with Delays.</span>
             <span class="publication-venue">In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2607.27807'>[Arxiv]</a> <span class="publication-tag" data-tag="L2O">L2O</span></span>
         </li>
-
+        
         <li class="publication-item" data-publication-item>
             <span class="publication-authors">Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>.</span>
             <span class="publication-title">Learning-Augmented Algorithms for Online Vertex Cover.</span>
             <span class="publication-venue">In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2606.22831'>[Arxiv]</a> <span class="publication-tag" data-tag="L2O">L2O</span></span>
         </li>
-
+        
         <li class="publication-item" data-publication-item>
             <span class="publication-authors">Haoze Lv, Ning Lu, Ziang Zhou, Yew-Soon Ong, <b>Shengcai Liu*</b>.</span>
             <span class="publication-title">AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design.</span>
             <span class="publication-venue">In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2605.08756'>[Arxiv]</a> <span class="publication-tag" data-tag="L2O">L2O</span> <span class="publication-tag" data-tag="LLM/Agent">LLM/Agent</span></span>
         </li>
-
+        
         <li class="publication-item" data-publication-item>
             <span class="publication-authors">Jiahao Wu, Ning Lu, <b>Shengcai Liu*</b>, Kun Wang, Yanting Yang, Baijiong Lin, Chen Jason Zhang, Li Qing, Ke Tang.</span>
             <span class="publication-title">Train at the Moving Edge: Rollout-Efficient RL for Large Reasoning Models.</span>
@@ -1491,9 +1531,29 @@
                 
                 <li>2026 - : Zheyu Zhang 张哲语</li>
                 
-                <li>2025 - : Jinglin Wang 王靖林</li>
+                <li>2025 - : Jinglin Wang 王靖林
+                    <div class="people-detail" lang="en">
+                        Research Intern at
+                        <strong>AMD</strong>
+                        <span class="people-internship-period">(2026.07–2026.12)</span>
+                    </div>
+                </li>
                 
-                <li>2025 - : Haoze Lv 吕昊泽 (joint Ph.D. program with Beijing Zhongguancun Academy)</li>
+                <li>2025 - : Haoze Lv 吕昊泽 (joint Ph.D. program with Beijing Zhongguancun Academy)
+                    <div class="people-detail" lang="en">
+                        Incoming Research Intern at
+                        <strong>AMD</strong>
+                        <span class="people-internship-period">(from 2027.01)</span>
+                    </div>
+                </li>
+                
+                <li>2023 - : Zhiyuan Wang (co-supervised with Prof. Ke Tang)
+                    <div class="people-detail" lang="en">
+                        Research Intern at
+                        <strong>Huawei Pangu LLM Team（华为盘古大模型组）</strong>
+                        <span class="people-internship-period">(from 2026.12)</span>
+                    </div>
+                </li>
                 
             </ul>
         </li>
@@ -1506,9 +1566,17 @@
                 
                 <li>2026 - : Linran Zhong 钟林然</li>
                 
-                <li>2025 - : Zubin Zheng 郑祖彬</li>
+                <li>2025 - : Zubin Zheng 郑祖彬
+                    <div class="people-detail" lang="en">
+                        Research Intern at
+                        <strong>DeepCybo（深度机智）</strong>
+                        <span class="people-internship-period">(2026.07–2026.12)</span>
+                    </div>
+                </li>
                 
                 <li>2025 - : Zhucai Duan 段柱材 (joint M.Sc. program with Ping An Technology)</li>
+                
+                <li>2025 - : Yuzhou Qin 秦禹洲 (co-supervised with Prof. Ke Tang)</li>
                 
             </ul>
         </li>
@@ -1517,11 +1585,26 @@
             <p class="activity-category">Alumni</p>
             <ul class="activity-content people-list">
                 
-                <li>2021 - 2026: <a href='https://colinlu50.github.io'>Ning Lu 卢宁</a>, Ph.D. student (co-supervised with Prof. Ke Tang and Prof. Qi Wang). Next position / 去向: Bailing LLM Post-Training Team, Ant Group (Ant Star-Plan A Talent Program) / 蚂蚁集团百灵大模型后训练组（蚂蚁星-PlanA人才计划）</li>
+                <li>2021 - 2026: <a href='https://colinlu50.github.io'>Ning Lu 卢宁</a>, Ph.D. student (co-supervised with Prof. Ke Tang and Prof. Qi Wang)
+                    <div class="people-detail alumni-destination">
+                        <span aria-hidden="true">&rarr;</span>
+                        <span><strong lang="zh-CN">蚂蚁集团百灵大模型后训练组（蚂蚁星-PlanA人才计划）</strong> / <span lang="en">Ant Group Bailing LLM Post-Training Team (Ant Star Plan A)</span></span>
+                    </div>
+                </li>
                 
-                <li>2020 - 2026: <a href='https://jiahaowugit.github.io/jiahaowu.github.io/'>Jiahao Wu 吴嘉豪</a>, Ph.D. student (co-supervised with Prof. Ke Tang). Next position / 去向: Postdoctoral Researcher, The Hong Kong Polytechnic University / 香港理工大学博士后</li>
+                <li>2020 - 2026: <a href='https://jiahaowugit.github.io/jiahaowu.github.io/'>Jiahao Wu 吴嘉豪</a>, Ph.D. student (co-supervised with Prof. Ke Tang)
+                    <div class="people-detail alumni-destination">
+                        <span aria-hidden="true">&rarr;</span>
+                        <span><strong lang="zh-CN">香港理工大学博士后</strong> / <span lang="en">Postdoc, The Hong Kong Polytechnic University</span></span>
+                    </div>
+                </li>
                 
-                <li>2020 - 2026: Xuanfeng Li 李炫锋, Ph.D. student (co-supervised with Prof. Ke Tang). Next position / 去向: Postdoctoral Researcher, Harbin Institute of Technology, Shenzhen / 哈尔滨工业大学（深圳）博士后</li>
+                <li>2020 - 2026: Xuanfeng Li 李炫锋, Ph.D. student (co-supervised with Prof. Ke Tang)
+                    <div class="people-detail alumni-destination">
+                        <span aria-hidden="true">&rarr;</span>
+                        <span><strong lang="zh-CN">哈尔滨工业大学（深圳）博士后</strong> / <span lang="en">Postdoc, Harbin Institute of Technology, Shenzhen</span></span>
+                    </div>
+                </li>
                 
             </ul>
         </li>
@@ -1559,18 +1642,18 @@
         <p style="margin-top: 5px;">
             <!-- 1. 访客统计部分 -->
             
-            <!-- 引入不蒜子脚本 -->
-            <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-            <span id="busuanzi_container_site_pv" style="display:none">
-                访问人数: <span id="busuanzi_value_site_pv" style="font-weight: bold; color: #000;"></span>
+            <span id="busuanzi_container_site_pv" data-counter-state="unavailable"
+                data-unavailable-text="暂不可用" data-cached-text="（上次统计）">
+                访问人数: <span id="busuanzi_value_site_pv" aria-live="polite" style="font-weight: bold; color: #000;">暂不可用</span><span id="visitor-counter-status"></span>
             </span>
+            <script defer src="./files/visitor-counter.js"></script>
             <!-- 分隔符 -->
             &nbsp;&nbsp;|&nbsp;&nbsp;
             
 
             <!-- 2. Last Updated 部分 -->
             <!-- 使用 Python (build.py) 传入的 build_date 变量 -->
-            &copy; Shengcai LIU. Last updated: 2026-12-02.
+            &copy; Shengcai LIU. Last updated: 2026-12-04.
         </p>
     </div>
     <script type="text/javascript">

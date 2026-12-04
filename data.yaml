@@ -2,7 +2,7 @@ profile:
   name_en: "Shengcai LIU"
   name_cn: "刘晟材"
   title_en: "Tenure-Track Assistant Professor, Ph.D Supervisor"
-  title_cn: "副研究员（助理教授），博导"
+  title_cn: "助理教授，博导"
   affiliations:
     - "Department of Computer Science and Engineering"
     - "Southern University of Science and Technology"
@@ -17,6 +17,16 @@ profile:
 biography:
   en: "I received my B.Sc. and Ph.D. degrees in the School of Computer Science and Technology from USTC in 2014 and 2020, respectively, advised by Prof. Xin Yao and Prof. Ke Tang. From Jan 2021 to Jan 2023, I was a Research Assistant Professor at the CSE Department of SUSTech. From Jan 2023 to May 2024, I was a Visiting Professor, and later a senior scientist, at CFAR, A*STAR, Singapore, in collaboration with Prof. Yew-Soon Ong from NTU. Since 2026, I have served as an Associate Editor of the IEEE Transactions on Emerging Topics in Computational Intelligence (IEEE TETCI). I am also a member of the NICAL lab."
   cn: "刘晟材博士，分别在2014年和2020年于中国科学技术大学计算机学院获得学士和博士学位。曾在新加坡科技研究局担任高级研究科学家，现任南方科技大学计算机科学与工程系助理教授、博导，北京中关村学院兼职博导，并担任 IEEE TETCI 副编。长期从事学习优化 (Learn to optimize)、大模型（LLM）/ 智能体（Agents）及其在计算代码优化、科学领域的应用研究。已获批主持国自然基金两项、华为合作项目两项，迄今已在NeurIPS、ICML、AAAI等CCF-A类会议以及IEEE TPAMI、TEVC等人工智能旗舰期刊上以一作/通讯作者身份发表论文30余篇。刘博士曾多次受邀在国际学术会议上做大会报告，包括达格施图尔城堡研讨会2023、IEEE世界计算智能大会2022、以及第七届演化计算与学习研讨会。"
+
+recruitment:
+  enabled: true
+  internships: >-
+    课题组与华为、AMD、深度机智等企业长期开展科研合作。我会推荐研究表现出色的研究生到 <span lang='en'>LLM/Agent, Embodied AI, and AI Infra</span> 领域的前沿实验室做研究实习。详情见 <a href='#tag_students' lang='en'>People &amp; Alumni</a>。
+  content: >-
+    <strong>招募</strong>：本课题组常年招收硕士生、博士生、访问学生、博士后和研究助理教授，不定时招收北京中关村学院与南方科技大学联合培养的博士生。
+    欢迎数理基础扎实、代码能力强的同学（<a class='application-note-link' href='before-you-apply.html'>申请须知</a>）申请。
+    申请时请将本人自述、成绩单、个人简历及能力证明材料发送至邮箱 liusc3 AT sustech.edu.cn 以及 chengy6 AT mail.sustech.edu.cn。邮件主题请注明「姓名＋申请职位」或「姓名＋拟入学年份＋硕士生或博士生」。
+    【由于申请邮件数量较多，恕无法逐一回复。】
 
 # ==========================================
 # 核心内容区块
@@ -149,18 +159,6 @@ sections:
       - "<b>Learn to Optimize (L2O)</b>"
       - "<b>LLM/Agent (Post-Training) for Computing Code Optimization</b>"
       - "<b>LLM/Agent Scientific Applications in Quantum and Material</b>"
-    recruitment:
-      enabled: true
-      content: >
-        <strong>招募</strong>: 本课题组常年招收硕士/博士研究生、访问学生、博士后、研究助理教授，不定时招收北京中关村学院-南方科技大学联合培养博士生。
-        欢迎数理基础扎实、代码能力强的同学申请。申请时请将本人自述、成绩单、个人简历及相关能力发送至邮箱 liusc3 AT sustech.edu.cn 以及 chengy6 AT mail.sustech.edu.cn，邮件主题请注明为 申请人姓名+申请xx职位/xxx年入学博士生/硕士生.
-        【由于申请邮件数量较多，恕无法逐一回复。】
-        <br><br>
-        <strong>Recruitment</strong>: We have open positions for M.Sc./Ph.D. students, Visiting Scholars, Postdocs, and Research Assistant Professors. Candidates with strong backgrounds in mathematics and programming are highly encouraged to apply.
-        To Apply: Please email your CV, transcripts, and personal statement to liusc3 AT sustech.edu.cn and chengy6 AT mail.sustech.edu.cn. Subject Line: Name + Position Applied / Intake Year.
-        [Due to the large volume of applications, I am unable to reply to every email.]
-        <br><br>
-        <a class='application-note-link' href='before-you-apply.html'>Before You Apply: Things You Must Know（在你申请之前你必须知道的事）</a>
 
   - id: "tag_projects"
     nav_label: "[Grants & Awards]"
@@ -466,19 +464,43 @@ sections:
       - title: "PhD Students"
         entries:
           - "2026 - : Zheyu Zhang 张哲语"
-          - "2025 - : Jinglin Wang 王靖林"
-          - "2025 - : Haoze Lv 吕昊泽 (joint Ph.D. program with Beijing Zhongguancun Academy)"
+          - text: "2025 - : Jinglin Wang 王靖林"
+            internship:
+              organization: "AMD"
+              period: "2026.07–2026.12"
+          - text: "2025 - : Haoze Lv 吕昊泽 (joint Ph.D. program with Beijing Zhongguancun Academy)"
+            internship:
+              organization: "AMD"
+              period: "from 2027.01"
+              incoming: true
+          - text: "2023 - : Zhiyuan Wang (co-supervised with Prof. Ke Tang)"
+            internship:
+              organization: "Huawei Pangu LLM Team（华为盘古大模型组）"
+              period: "from 2026.12"
       - title: "Master Students"
         entries:
           - "2026 - : Shuqi Yuan 袁书起"
           - "2026 - : Linran Zhong 钟林然"
-          - "2025 - : Zubin Zheng 郑祖彬"
+          - text: "2025 - : Zubin Zheng 郑祖彬"
+            internship:
+              organization: "DeepCybo（深度机智）"
+              period: "2026.07–2026.12"
           - "2025 - : Zhucai Duan 段柱材 (joint M.Sc. program with Ping An Technology)"
+          - "2025 - : Yuzhou Qin 秦禹洲 (co-supervised with Prof. Ke Tang)"
       - title: "Alumni"
         entries:
-          - "2021 - 2026: <a href='https://colinlu50.github.io'>Ning Lu 卢宁</a>, Ph.D. student (co-supervised with Prof. Ke Tang and Prof. Qi Wang). Next position / 去向: Bailing LLM Post-Training Team, Ant Group (Ant Star-Plan A Talent Program) / 蚂蚁集团百灵大模型后训练组（蚂蚁星-PlanA人才计划）"
-          - "2020 - 2026: <a href='https://jiahaowugit.github.io/jiahaowu.github.io/'>Jiahao Wu 吴嘉豪</a>, Ph.D. student (co-supervised with Prof. Ke Tang). Next position / 去向: Postdoctoral Researcher, The Hong Kong Polytechnic University / 香港理工大学博士后"
-          - "2020 - 2026: Xuanfeng Li 李炫锋, Ph.D. student (co-supervised with Prof. Ke Tang). Next position / 去向: Postdoctoral Researcher, Harbin Institute of Technology, Shenzhen / 哈尔滨工业大学（深圳）博士后"
+          - text: "2021 - 2026: <a href='https://colinlu50.github.io'>Ning Lu 卢宁</a>, Ph.D. student (co-supervised with Prof. Ke Tang and Prof. Qi Wang)"
+            destination:
+              cn: "蚂蚁集团百灵大模型后训练组（蚂蚁星-PlanA人才计划）"
+              en: "Ant Group Bailing LLM Post-Training Team (Ant Star Plan A)"
+          - text: "2020 - 2026: <a href='https://jiahaowugit.github.io/jiahaowu.github.io/'>Jiahao Wu 吴嘉豪</a>, Ph.D. student (co-supervised with Prof. Ke Tang)"
+            destination:
+              cn: "香港理工大学博士后"
+              en: "Postdoc, The Hong Kong Polytechnic University"
+          - text: "2020 - 2026: Xuanfeng Li 李炫锋, Ph.D. student (co-supervised with Prof. Ke Tang)"
+            destination:
+              cn: "哈尔滨工业大学（深圳）博士后"
+              en: "Postdoc, Harbin Institute of Technology, Shenzhen"
 
   - id: "tag_teaching"
     nav_label: "[Teaching]"
