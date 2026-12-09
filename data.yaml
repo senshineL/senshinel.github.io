@@ -254,7 +254,7 @@ sections:
           - authors: "Rui Xu, Yufan Liao, Haoze Lv, <b>Shengcai Liu*</b>, Yi Mei, Ke Tang"
             title: "Large Language Model-Driven Cooperative Operator Ensemble Evolution for Permutation Flow Shop Scheduling"
             tags: ["L2O", "LLM/Agent", "Applications"]
-            venue: "<b>IEEE Transactions on Evolutionary Computation</b>, 2026, To appear. <a href='https://arxiv.org/abs/2606.15334'>[Arxiv]</a>"
+            venue: "<b>IEEE Transactions on Evolutionary Computation</b>, 2026, Early Access. <a href='https://ieeexplore.ieee.org/abstract/document/11814196/'>[Paper]</a> <a href='https://arxiv.org/abs/2606.15334'>[Arxiv]</a> <a href='https://github.com/Yufannnnnn/IGDOE-SCOE-PFSP'>[Code]</a>"
           - authors: "Qingya Li, <b>Shengcai Liu*</b>, Wenjie Chen, Juan Zou, Ke Tang, and Xin Yao"
             title: "Knowledge-Guided Memetic Algorithm for Capacitated Arc Routing Problems with Time-Dependent Service Costs"
             tags: ["Applications"]
@@ -356,7 +356,7 @@ sections:
           - authors: "Haoze Lv, Ning Lu, Ziang Zhou, Yew-Soon Ong, <b>Shengcai Liu*</b>"
             title: "AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design"
             tags: ["L2O", "LLM/Agent"]
-            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2605.08756'>[Arxiv]</a>"
+            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2605.08756'>[Arxiv]</a> <a href='https://github.com/Antoniano1963/AHD-Agent'>[Code]</a>"
           - authors: "Jiahao Wu, Ning Lu, <b>Shengcai Liu*</b>, Kun Wang, Yanting Yang, Baijiong Lin, Chen Jason Zhang, Li Qing, Ke Tang"
             title: "Train at the Moving Edge: Rollout-Efficient RL for Large Reasoning Models"
             tags: ["LLM/Agent"]
