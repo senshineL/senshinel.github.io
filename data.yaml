@@ -276,9 +276,9 @@ sections:
             tags: ["Applications"]
             venue: "<b>Memetic Computing</b>, 2026, 18(3): 33. <a href='https://link.springer.com/article/10.1007/s12293-026-00515-4'>[Paper]</a><a href='https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4832913'>[Arxiv]</a>"
           - authors: "Rui Xu, Xing Fan, <b>Shengcai Liu*</b>, Wenjie Chen, Ke Tang"
-            title: "Memetic Search for Green Vehicle Routing Problem with Private Capacitated Refueling Stations"
+            title: "Memetic Search for Green Vehicle Routing Problem With Private Capacitated Refueling Stations"
             tags: ["Applications"]
-            venue: "<b>IEEE Transactions on Evolutionary Computation</b>, 2025, Early Access. <a href='https://ieeexplore.ieee.org/abstract/document/11271862'>[Paper]</a> <a href='https://arxiv.org/pdf//2504.04527.pdf'>[Arxiv]</a> <a href='https://github.com/FXBZ-research/METS-Algorithm'>[Code]</a>"
+            venue: "<b>IEEE Transactions on Evolutionary Computation</b>, 2026, 30(6): 2347-2361. <a href='https://ieeexplore.ieee.org/abstract/document/11271862'>[Paper]</a> <a href='https://arxiv.org/pdf//2504.04527.pdf'>[Arxiv]</a> <a href='https://github.com/FXBZ-research/METS-Algorithm'>[Code]</a>"
           - authors: "Zhiyuan Wang, <b>Shengcai Liu*</b>, Peng Yang, and Ke Tang*"
             title: "Evolving Generalizable Parallel Algorithm Portfolios for Binary Optimization Problems via Domain-Agnostic Instance Generation"
             tags: ["L2O"]
@@ -348,11 +348,11 @@ sections:
           - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>, Ke Tang"
             title: "Learning-Augmented and Randomized Algorithms for Line Aggregation with Delays"
             tags: ["L2O"]
-            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2607.27807'>[Arxiv]</a>"
+            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2607.27807'>[Arxiv]</a> <a href='https://github.com/RealInsistWu/Learning-Augmented-LAD'>[Code]</a>"
           - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>"
             title: "Learning-Augmented Algorithms for Online Vertex Cover"
             tags: ["L2O"]
-            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2606.22831'>[Arxiv]</a>"
+            venue: "In: <b>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'2027)</b>, Montréal, Canada, Feb 16 - 23, 2027, To appear. <a href='https://arxiv.org/abs/2606.22831'>[Arxiv]</a> <a href='https://github.com/RealInsistWu/Learning-Augmented-Online-Vertex-Cover'>[Code]</a>"
           - authors: "Haoze Lv, Ning Lu, Ziang Zhou, Yew-Soon Ong, <b>Shengcai Liu*</b>"
             title: "AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design"
             tags: ["L2O", "LLM/Agent"]
