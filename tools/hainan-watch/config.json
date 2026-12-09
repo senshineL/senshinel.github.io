@@ -1,9 +1,0 @@
-{
-  "flight_number": "HU7704",
-  "departure_date": "2026-12-02",
-  "origin": "SZX",
-  "destination": "PEK",
-  "interval_seconds": 900,
-  "minimum_qualifying_rate": "0.50",
-  "browser_channel": "msedge"
-}
