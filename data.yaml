@@ -384,7 +384,7 @@ sections:
           - authors: "Ning Lu, <b>Shengcai Liu*</b>, Jiahao Wu, Weiyu Chen, Zhirui Zhang, Yew-Soon Ong, Qi Wang, Ke Tang"
             title: "Safe Delta: Consistently Preserving Safety when Fine-Tuning LLMs on Diverse Datasets"
             tags: ["LLM/Agent"]
-            venue: "In: <b>Proceedings of the 42nd International Conference on Machine Learning (ICML'2025)</b>, Vancouver, Canada, Jul 13 - 19, 2025. <a href='https://openreview.net/forum?id=QsCDgFKErb'>[Paper]</a> <a href='https://arxiv.org/abs/2505.12038'>[Arxiv]</a> <a href='https://github.com/ColinLu50/SafeDelta'>[Code]</a>"
+            venue: "In: <b>Proceedings of the 42nd International Conference on Machine Learning (ICML'2025)</b>, Vancouver, Canada, Jul 13 - 19, 2025, 40537-40559. <a href='https://openreview.net/forum?id=QsCDgFKErb'>[Paper]</a> <a href='https://arxiv.org/abs/2505.12038'>[Arxiv]</a> <a href='https://github.com/ColinLu50/SafeDelta'>[Code]</a>"
           - authors: "Jiahao Wu, Ning Lu, Zeiyu Dai, Wenqi Fan, <b>Shengcai Liu*</b>, Qing Li, Ke Tang"
             title: "Backdoor Graph Condensation"
             tags: ["Applications"]
