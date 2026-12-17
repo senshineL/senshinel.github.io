@@ -38,6 +38,10 @@ sections:
     type: "news"
     entries:
       - year: 2026
+        date: "Dec 16, 2026"
+        category: "ICLR"
+        content: "Our work on <a href='https://arxiv.org/abs/2609.36608'>accelerating on-policy distillation for agents</a> has been accepted to ICLR 2027."
+      - year: 2026
         date: "Nov 30, 2026"
         category: "AAAI"
         content: "Three papers on online approximation algorithms (<a href='https://arxiv.org/abs/2607.27807'>line aggregation</a> and <a href='https://arxiv.org/abs/2606.22831'>vertex cover</a>) and <a href='https://arxiv.org/abs/2605.08756'>agentic heuristic design</a> have been accepted to AAAI 2027."
@@ -215,10 +219,6 @@ sections:
             title: "How Good Are Coding Agents at Automatic Algorithm Design?"
             tags: ["L2O", "LLM/Agent"]
             venue: "arXiv preprint arXiv:2611.36339. <a href='https://arxiv.org/abs/2611.36339'>[Arxiv]</a> <a href='https://github.com/Antoniano1963/Agentic-AAD'>[Code]</a>"
-          - authors: "Zubin Zheng, Jiahao Wu, Shaofeng Zhang, Zhirui Zhang, Yew-Soon Ong, <b>Shengcai Liu*</b>"
-            title: "Act First, Reason Later: Accelerating On-Policy Distillation for Multi-Turn Agents via Reference-Conditioned Inverse Dynamics"
-            tags: ["LLM/Agent"]
-            venue: "arXiv preprint arXiv:2609.36608. <a href='https://arxiv.org/abs/2609.36608'>[Arxiv]</a>"
           - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>, Ke Tang"
             title: "Online Service with Per-Batch Maximum Delays"
             tags: ["L2O"]
@@ -345,6 +345,10 @@ sections:
             venue: "<b>IEEE Transactions on Evolutionary Computation</b>, 2021, 25(3): 595-607. <a href='https://ieeexplore.ieee.org/document/9354852/'>[Paper]</a> <a href='https://arxiv.org/pdf/2007.00501.pdf'>[Arxiv]</a> <a href='https://github.com/senshineL/CEPS'>[Code]</a>"
       - title: "Conference Papers"
         entries: # 原 items 改为 entries
+          - authors: "Zubin Zheng, Jiahao Wu, Shaofeng Zhang, Zhirui Zhang, Yew-Soon Ong, <b>Shengcai Liu*</b>"
+            title: "Act First, Reason Later: Accelerating On-Policy Distillation for Multi-Turn Agents via Reference-Conditioned Inverse Dynamics"
+            tags: ["LLM/Agent"]
+            venue: "In: <b>Proceedings of the 15th International Conference on Learning Representations (ICLR'2027)</b>, California, USA, Apr 26 - 30, 2027, To appear. <a href='https://openreview.net/forum?id=LxJOQDuVgh'>[Paper]</a> <a href='https://arxiv.org/abs/2609.36608'>[Arxiv]</a>"
           - authors: "Tianhang Lu, Runtian Ren, <b>Shengcai Liu*</b>, Ke Tang"
             title: "Learning-Augmented and Randomized Algorithms for Line Aggregation with Delays"
             tags: ["L2O"]
