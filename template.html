@@ -890,7 +890,9 @@
         <ul style="padding-inline-start:20px;padding-left:20px">
             {% for item in section.entries %}
             <li style="margin-bottom:10px">
+                {% if item.text -%}
                 {{ item.text }},
+                {% endif -%}
                 {% if item.note %}<strong>{{ item.note }}</strong>,{% endif %}
                 {% if item.year %}{{ item.year }},{% endif %}
                 {% if item.role %}<strong>{{ item.role }}</strong>{% endif %}
